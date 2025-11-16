@@ -41,8 +41,8 @@ app = Flask(__name__)
 CORS(app)
 
 # Configuration
-NEWS_API_KEY = os.getenv('NEWS_API_KEY', '460b9102c01e46caa8e507169b5139f3')
-ANTHROPIC_API_KEY = os.getenv('ANTHROPIC_API_KEY', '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')
+NEWS_API_KEY = os.getenv('NEWS_API_KEY', '')
+ANTHROPIC_API_KEY = os.getenv('ANTHROPIC_API_KEY', '')
 
 # 🚀 MAILGUN CONFIGURATION
 MAILGUN_CONFIG = {
